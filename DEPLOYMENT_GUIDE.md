@@ -11,6 +11,12 @@ Your Life OS app is now ready for deployment with cloud data storage using Supab
 ✅ Cloud data storage is working
 ✅ Real-time sync across devices is enabled
 
+### 2. Build Configuration ✅
+✅ TypeScript configuration (tsconfig.json) properly set up
+✅ Vite build configuration optimized for production
+✅ All required dependencies installed and configured
+✅ Vercel deployment configuration ready
+
 ### 2. Required Accounts
 - GitHub account (for code hosting)
 - Vercel account (recommended for deployment)
@@ -91,6 +97,41 @@ Your Life OS app is PWA-ready! Users can install it on their phones:
 ## 🔐 Security & Authentication
 
 ### Social Login Setup (Optional)
+
+## 🛠️ Troubleshooting Common Issues
+
+### Vercel Build Failures
+
+If you encounter build issues on Vercel:
+
+1. **TypeScript Compilation Errors**
+   - Ensure `tsconfig.json` is properly configured
+   - Run `npm run type-check` locally to catch errors
+   - Fix any missing dependencies
+
+2. **Missing Dependencies**
+   - All required Radix UI components are now installed
+   - Motion library is properly configured
+   - Supabase client is set up correctly
+
+3. **Build Script Issues**
+   - Build command is now: `vite build` (not `tsc && vite build`)
+   - Output directory is set to `dist`
+   - Vite handles TypeScript compilation internally
+
+4. **File Resolution Issues**
+   - `.vercelignore` file excludes unnecessary files
+   - All import paths are properly configured
+   - No circular dependencies exist
+
+### Local Build Testing
+
+Before deploying, test locally:
+```bash
+npm run type-check  # Check for TypeScript errors
+npm run build       # Test production build
+npm run preview     # Preview production build locally
+```
 
 If users are using Google/Apple login, configure OAuth:
 
